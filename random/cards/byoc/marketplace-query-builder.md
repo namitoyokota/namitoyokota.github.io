@@ -1,0 +1,3 @@
+# Marketplace Query Builder
+
+To save users from manually typing complex, multi-word search phrases every time they want to look up a card on secondary markets, the application automatically constructs a optimized marketplace query string behind the scenes. By sanitizing and combining individual local database fields—specifically the Release Year, Brand, Card Number, Player Name, and Variation type—the system builds a targeted search syntax designed to cut through noise on online platforms. This ensures that clicking an external marketplace shortcut instantly takes the user to the exact corresponding items on platforms like eBay, eliminating typos or broad search failures for rare parallels and inserts.

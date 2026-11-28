@@ -1,0 +1,3 @@
+# Complete Collection Indicator
+
+To give users a clear visual milestone when they successfully complete a set, the application features an automated, condition-aware completeness tracker that triggers a dedicated "Complete Collection" indicator badge on individual Set Library views. The frontend calculates this state dynamically on the active view by comparing the total count of distinct, unique card numbers logged in the user's personal Collection table against the absolute size of that set's base checklist. When the number of unique entries owned matches the set's total baseline print count, the grid interface instantly renders a visual confirmation badge, allowing collectors to verify full set completion at a glance without manually cross-referencing checklists.

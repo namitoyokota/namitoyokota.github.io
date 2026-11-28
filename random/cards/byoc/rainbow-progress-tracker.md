@@ -1,0 +1,5 @@
+# Rainbow Progress Tracker
+
+To support collectors pursuing a "rainbow"—the dedicated challenge of acquiring every parallel variation and printing plate color of a single player within a specific card set—the application aggregates variation checklists into a unified visual progress ring.
+
+When you select an athlete and a base set, the system dynamically queries the **Variation Library** table to build an exhaustive master list of all officially manufactured parallels for that card number, matching them directly against your personal inventory records. The resulting dashboard component displays a scannable grid showcasing high-quality images of every parallel layout in the set, graying out unowned entries while cleanly illuminating your acquired variations. By calculating your current ownership count against the absolute total of manufactured variations, the interface presents a live completeness percentage alongside a checklist of your missing targets, letting you see exactly how close you are to completing the rainbow without forcing you to cross-reference spreadsheets.

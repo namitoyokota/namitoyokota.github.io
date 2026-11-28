@@ -1,0 +1,5 @@
+# SportsCardsPro API - Automated Set Checklist Sync
+
+To build out a massive, accurate catalog of physical card sets without manual data entry, the application integrates with the **SportsCardsPro API** to handle product discovery and automated checklist generation.
+
+When a user or admin looks up a release inside the "Add Set" panel, the app triggers a fuzzy-search query that matches their text string against SportsCardsPro's extensive retail database. The system then captures the returned JSON data to instantly auto-populate our local global layout tables with verified manufacturer details—including release year, brand names, and the complete base card checklist. Furthermore, the API imports all known parallel and insert variations alongside their official rarity distributions, instantly mapping complex product sets into clean database records without anyone typing a single line numbers.

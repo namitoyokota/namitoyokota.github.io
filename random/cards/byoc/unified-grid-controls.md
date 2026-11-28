@@ -1,0 +1,7 @@
+# Unified Grid Controls
+
+To keep the application fast and scannable as a collector's inventory grows, the **Player Library**, **Set Library**, and personal **Collection** pages each utilize a dedicated, isolated grid control panel. Rather than searching across the entire app globally, these controls operate strictly within the active view to help users drill down from thousands of records to a specific entity in seconds.
+
+- **In-Page Fuzzy Search:** A responsive text input located at the top of each individual layout that lets users filter the active page's dataset by primary strings—such as typing an athlete's name on the Player page, or a manufacturer name on the Set page—without needing exact spelling matches.
+- **Context-Aware Sidebar Filters:** Multi-select filtering panels tailored specifically to the unique structure of each page. Users can filter the Player Library by sport or league; the Set Library by release year, manufacturer, or variation type; and their personal Collection by grading company, numeric grade, or custom physical box location.
+- **Column-Header Sorting:** Interactive table triggers that let users re-order data on the fly. Active views can be sorted alphabetically by name, numerically by card number or print run, or chronologically by purchase date, keeping relevant information organized directly within the current workflow.

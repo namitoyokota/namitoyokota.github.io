@@ -1,0 +1,138 @@
+\documentclass[letterpaper,11pt]{article}
+
+% Packages
+\usepackage[sfdefault]{noto-sans}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{setspace}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[empty]{fullpage}
+
+% Document styling
+\onehalfspacing
+\pdfgentounicode=1
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\titleformat{\section}{\large\color{gray}}{}{0em}{}[\color{black}]
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.5in}
+\addtolength{\textheight}{1in}
+
+% Reusable experience formatting
+\newcommand{\experienceSection}[3]{%
+    \vspace{6pt}
+    \noindent\textbf{#1}\\
+    \noindent\textit{#2}\\
+    \noindent\small\color{gray}#3\normalsize\color{black}
+}
+
+\newcommand{\bulletPointListStart}{%
+    \begin{itemize}[nosep]
+}
+
+\newcommand{\bulletPoint}[1]{%
+    \item\small #1
+}
+
+\newcommand{\bulletPointListEnd}{%
+    \end{itemize}\vspace{8pt}
+}
+
+\begin{document}
+
+% Header
+\noindent
+\textbf{\Large Namito Yokota}\\
+Email: \href{mailto:namitoyokota@icloud.com}{namitoyokota@icloud.com}\\
+Phone: 256-566-7004\\
+Location: Huntsville, Alabama\\
+LinkedIn: \href{http://www.linkedin.com/in/namito}{linkedin.com/in/namito}\\
+Portfolio: \href{http://www.namitoyokota.com}{namitoyokota.com}
+
+% Summary
+\section{Summary}
+A results-driven senior software engineer with over 6 years of experience creating secure, robust, maintainable solutions.
+
+% Skills
+\section{Skills}
+\begin{itemize}[nosep, leftmargin=0in, label={}]
+    \item \small{\textbf{Languages:} TypeScript, JavaScript, C\#, HTML, CSS, Python, SQL}
+    \item \small{\textbf{Frameworks:} React, Angular, Aurelia, .NET, Tailwind}
+    \item \small{\textbf{Infrastructure:} AWS, Azure, Docker, Kubernetes, REST API, GraphQL}
+    \item \small{\textbf{DevOps:} GitHub, Azure DevOps, Git, CI/CD, NPM, NuGet}
+    \item \small{\textbf{Data Engineering:} Airbyte, Airflow, Apache Flink, Apache Spark, dbt, Snowflake, Iceberg, Athena, Trino}
+    \item \small{\textbf{Methodologies:} Agile, Scrum, Kanban}
+\end{itemize}
+
+% Experience
+\section{Experience}
+
+\experienceSection
+    {Senior Software Engineer}
+    {GEICO}
+    {July 2025 -- Present}
+\bulletPointListStart
+    \bulletPoint{Lead a five-person engineering subteam, serving as Scrum lead to coordinate priorities, remove blockers, and mentor engineers through technical and career development.}
+    \bulletPoint{Serve as technical lead for DPX, leading design discussions, reviewing engineering proposals, evaluating architectural tradeoffs, and guiding developers toward scalable and maintainable solutions.}
+    \bulletPoint{Partner with the Engineering Manager to help oversee 15 engineers, leading PI planning, cross-team coordination, technical priorities, and broader delivery planning.}
+    \bulletPoint{Lead modernization of DPX engineering practices across releases, automated testing, feature flags, observability tooling, coding standards, UX workflows, and AI-assisted tooling.}
+\bulletPointListEnd
+
+\experienceSection
+    {Senior Software Engineer}
+    {Ncontracts}
+    {September 2024 -- July 2025}
+\bulletPointListStart
+    \bulletPoint{Led a full front-end rewrite of the Control Assessments application from Aurelia to React, modernizing 70,000+ lines of code as part of the initiative to unify the Venminder and Ncontracts product suites.}
+    \bulletPoint{Architected a dynamic deliverable generation system that filled client data into customizable layouts, producing 10,000+ assessment PDFs through a single streamlined endpoint.}
+    \bulletPoint{Spearheaded the design and implementation of the Playwright testing framework, integrating it with Azure DevOps to automate release testing reports in the internal tool, accelerating release cycles by 18\%.}
+\bulletPointListEnd
+
+\experienceSection
+    {Senior Software Engineer I}
+    {Venminder}
+    {January 2024 -- September 2024}
+\bulletPointListStart
+    \bulletPoint{Directed front-end development of the Aurelia-based Control Assessments application, which generates vendor assessments and contributes to over 60\% (\~\$20M) of the company's total revenue.}
+    \bulletPoint{Led a company-wide initiative to implement a front-end state management system using in-memory variables, browser storage, and URL parameters, removing 800+ lines of code and 20+ duplicate API requests.}
+    \bulletPoint{Standardized application-wide presentation details, including font sizing and deprecated-library migrations, to improve UI consistency and maintainability.}
+\bulletPointListEnd
+
+\experienceSection
+    {Software Engineer II}
+    {Venminder}
+    {December 2022 -- January 2024}
+\bulletPointListStart
+    \bulletPoint{Contributed to the creation of a reusable component library of 25+ components used by 40+ developers and 3 codebases, standardizing the design language and improving accessibility.}
+    \bulletPoint{Established and enforced front-end coding standards using ESLint and Prettier across the Aurelia codebase.}
+    \bulletPoint{Triaged security vulnerabilities and remediated bugs, documenting detailed root cause analysis and solutions.}
+\bulletPointListEnd
+
+\experienceSection
+    {Cloud Application UI Developer}
+    {Hexagon Safety \& Infrastructure}
+    {January 2021 -- December 2022}
+\bulletPointListStart
+    \bulletPoint{Developed front-end features within an Angular-based micro-frontend architecture spanning 42 NPM packages, collaborating with 25+ engineers across the HxGN Connect platform.}
+    \bulletPoint{Led an initiative to share TypeScript business logic across web and mobile platforms using NPM, improving code consistency, reducing duplication, and streamlining cross-platform development.}
+    \bulletPoint{Implemented real-time notifications in Angular using SignalR, including throttling logic and UI integration via toast messages to ensure a responsive and non-intrusive user experience.}
+    \bulletPoint{Built an end-to-end C\# command-line load testing tool using processes and threads to analyze HxGN Connect performance under stress.}
+    \bulletPoint{Facilitated training and development for entry-level front-end engineers through technical guidance and hands-on collaboration.}
+\bulletPointListEnd
+
+% Education
+\section{Education}
+\begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{B.S. in Computer Science, minor in Mathematics}
+        & \small\color{gray}August 2017 -- December 2020 \\
+    \small\color{gray}The University of Alabama
+        & \small Tuscaloosa, AL \\
+\end{tabular*}
+
+\end{document}

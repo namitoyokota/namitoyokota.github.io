@@ -1,0 +1,119 @@
+\documentclass[letterpaper,11pt]{article}
+
+% Packages
+\usepackage[sfdefault]{noto-sans}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{multicol}
+\usepackage{setspace}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[empty]{fullpage}
+
+% Styling
+\onehalfspacing
+\pdfgentounicode=1
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\titleformat{\section}{\large\color{gray}}{}{0em}{}[\color{black} \vspace{-5pt}]
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+% Document
+\begin{document}
+
+% Hero
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+    \textbf{\Large \href{http://www.namitoyokota.com/}{Namito Yokota}} & \color{gray}\href{http://www.linkedin.com/in/namito}{linkedin.com/in/namito},
+    \color{gray}\href{mailto:namitoyokota@icloud.com}{namitoyokota@icloud.com} \\
+\end{tabular*}
+
+% Technical Skills
+% \vspace{-5pt}
+\section{Technical Skills}
+\vspace{-16pt}
+\begin{multicols}{2}
+\begin{itemize}[nosep, leftmargin=0in, label={}]
+    \small{
+        \item \textbf{Languages:} TypeScript, JavaScript, HTML, Sass, CSS, C\#
+        \item \textbf{Frameworks/Libraries:} React, Angular, .NET, Tailwind
+        \item \textbf{DevOps:} AWS, Azure DevOps, GitHub, NPM, NuGet, Git
+        \item \textbf{Methodologies:} Agile (Scrum and Kanban), Waterfall
+    }
+\end{itemize}
+\end{multicols}
+
+% Experience
+\newcommand{\experienceSectionListStart}{\begin{itemize}[nosep, leftmargin=0in, label={}]}
+\newcommand{\experienceSection}[2]{
+    \vspace{-2pt}\item
+        \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1} & \small{\color{gray}#2} \\
+    \end{tabular*}
+}
+\newcommand{\bulletPointListStart}{\begin{itemize}[nosep]}
+\newcommand{\bulletPoint}[1]{\item\small{{#1}}}
+\newcommand{\bulletPointListEnd}{\end{itemize}\vspace{2pt}}
+\newcommand{\experienceSectionListEnd}{\end{itemize}}
+
+\vspace{-12pt}
+\section{Experience}
+\vspace{-4pt}
+\experienceSectionListStart
+    \experienceSection
+        {Senior Frontend Engineer\normalfont, \textit{GEICO} -- Remote}{July 2025 -- Present}
+        \bulletPointListStart
+            \bulletPoint{Overseeing front-end development of a high-visibility internal data engineering platform that enables 15+ teams across the organization to manage, schedule, and monitor pipelines for cross-system data transfers.}
+            \bulletPoint{Collaborating with cross-functional leaders - including engineering management and product - to discuss architecture, prioritize roadmap goals, and plan the future of the platform.}
+            \bulletPoint{Mentoring and supporting 12 junior engineers through regular code reviews, pair programming, and technical guidance to accelerate their growth.}
+        \bulletPointListEnd
+    \experienceSection
+        {Senior Software Engineer\normalfont, \textit{Ncontracts (acquired Venminder)} -- Remote}{September 2024 -- July 2025}
+        \bulletPointListStart
+            \bulletPoint{Leading a full front-end rewrite of the Control Assessments application from Aurelia to React, modernizing 70,000+ lines of code as part of the broader initiative to unify the Venminder and Ncontracts product suites.}
+            \bulletPoint{Spearheaded the design and implementation of the Playwright testing framework, integrating it with Azure DevOps to automate release testing reports in the internal tool, accelerating release cycles by 18\%.}
+            \bulletPoint{Architected a dynamic deliverable generation system that auto-filled client data into customizable layouts, producing 10,000+ assessment PDFs through a single streamlined endpoint.}
+        \bulletPointListEnd
+    \vspace{6pt}
+        \textbf{Senior Software Engineer I\normalfont, \textit{Venminder} -- Remote} \hfill \small\textcolor{gray}{January 2024 -- September 2024} \\
+        \textbf{Software Engineer II}\hfill \small\textcolor{gray}{December 2022 -- January 2024} \\
+        \bulletPointListStart
+            \bulletPoint{Directed front-end development of the Control Assessments internal application, which generates vendor assessments and contributes to over 60\% (\~\$20M) of the company’s total revenue.}
+            \bulletPoint{Collaborated with the creation of a reusable component library of 25+ components used by 40+ developers and 3 codebases, standardizing design language and improving accessibility.}
+            \bulletPoint{Led company-wide initiative to implement a front-end state management system using in-memory variables, browser storage, and URL parameters, removing 800+ lines of code and 20+ duplicate API requests.}
+        \bulletPointListEnd
+    \experienceSection
+        {Cloud Application UI Developer\normalfont, \textit{Hexagon} -- Madison, AL}{January 2021 -- December 2022}
+        \bulletPointListStart
+            \bulletPoint{Developed the front-end of HxGN Connect, a distributed SaaS surveillance solution used by city governments, with an Angular-based micro-frontend architecture with 42 NPM packages.}
+            \bulletPoint{Led an initiative to share TypeScript business logic across web and mobile platforms using NPM, improving code consistency, reducing duplication, and streamlining cross-platform development.}
+            \bulletPoint{Implemented real-time notifications in Angular using SignalR, including throttling logic and UI integration via toast messages to ensure a responsive and non-intrusive user experience.}
+        \bulletPointListEnd
+    \experienceSection
+        {WordPress Developer (Intern)\normalfont, \textit{Trips4Trade} -- Tuscaloosa, AL}{September 2019 -- December 2019}
+        \bulletPointListStart
+            \bulletPoint{Maintained and enhanced the Trips4Trade platform, supporting 700+ monthly visitors by ensuring site stability, fixing bugs, and implementing user experience improvements.}
+            \bulletPoint{Created and delivered the MVP for Trips4TradeAuctions, a sister site to expand the platform’s offerings, enabling users to auction trips with a streamlined bidding interface.}
+        \bulletPointListEnd
+    \experienceSection
+        {Web Developer (Intern)\normalfont, \textit{threeDays} -- Madison, AL}{January 2017 -- April 2017}
+        \bulletPointListStart
+            \bulletPoint{Built responsive static web templates using HTML and CSS, tailored for use by 25+ clients, ensuring compatibility across devices and modern browsers.}
+        \bulletPointListEnd
+    \experienceSectionListEnd
+
+% Education
+\vspace{-5pt}
+\section{Education}
+\vspace{-4pt}
+\begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{B.S. in Computer Science\normalfont, with a Minor in Mathematics} & \small\color{gray}August 2017 -- December 2020 \\
+    \small\color{gray}The University of Alabama & \small Tuscaloosa, AL \\
+\end{tabular*}
+
+\end{document}

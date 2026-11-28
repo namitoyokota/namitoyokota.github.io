@@ -1,0 +1,116 @@
+\documentclass[letterpaper,11pt]{article}
+
+% Packages
+\usepackage[sfdefault]{noto-sans}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{multicol}
+\usepackage{setspace}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[empty]{fullpage}
+
+% Styling
+\onehalfspacing
+\pdfgentounicode=1
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\titleformat{\section}{\large\color{gray}}{}{0em}{}[\color{black} \vspace{-5pt}]
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+% Document
+\begin{document}
+
+% Hero
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+    \textbf{\Large \href{http://www.namitoyokota.com/}{Namito Yokota}} & \color{gray}\href{http://www.linkedin.com/in/namito}{linkedin.com/in/namito},
+    \color{gray}\href{mailto:namitoyokota@icloud.com}{namitoyokota@icloud.com} \\
+\end{tabular*}
+
+% Technical Skills
+% \vspace{-5pt}
+\section{Technical Skills}
+\vspace{-16pt}
+\begin{multicols}{2}
+\begin{itemize}[nosep, leftmargin=0in, label={}]
+    \small{
+        \item \textbf{Languages:} TypeScript, JavaScript, HTML, Sass, CSS, C\#
+        \item \textbf{Frameworks/Libraries:} React, Angular, .NET, Tailwind
+        \item \textbf{DevOps:} AWS, Azure DevOps, GitHub, NPM, NuGet, Git
+        \item \textbf{Methodologies:} Agile (Scrum and Kanban), Waterfall
+    }
+\end{itemize}
+\end{multicols}
+
+% Experience
+\newcommand{\experienceSectionListStart}{\begin{itemize}[nosep, leftmargin=0in, label={}]}
+\newcommand{\experienceSection}[2]{
+    \vspace{-2pt}\item
+        \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1} & \small{\color{gray}#2} \\
+    \end{tabular*}
+}
+\newcommand{\experienceSectionCombined}[6]{
+    \vspace{-2pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1} & \small{\color{gray}#2} \\
+        \textbf{#3} & \small{\color{gray}#4} \\
+        \textbf{#5} & \small{\color{gray}#6} \\
+    \end{tabular*}
+}
+\newcommand{\bulletPointListStart}{\begin{itemize}[nosep]\vspace{4pt}}
+\newcommand{\bulletPoint}[1]{\item\small{{#1}}}
+\newcommand{\bulletPointListEnd}{\end{itemize}\vspace{8pt}}
+\newcommand{\experienceSectionListEnd}{\end{itemize}}
+
+\vspace{-12pt}
+\section{Experience}
+\vspace{-4pt}
+\experienceSectionListStart
+    \experienceSection
+        {Senior Software Engineer (Team Lead)\normalfont, \textit{GEICO} -- Remote}{July 2025 -- Present}
+        \small{DPX is an internal data engineering platform that enables teams across GEICO to build, schedule, manage, and monitor pipelines that move and transform enterprise data into reliable datasets for applications, reporting, analytics, and business decision-making.}
+        \bulletPointListStart
+            \bulletPoint{Lead a five-person engineering team, serving as Scrum lead to coordinate priorities, remove blockers, and mentor engineers through technical and career development.}
+            \bulletPoint{Serve as technical lead for DPX, leading design discussions, reviewing engineering proposals, evaluating architectural tradeoffs, and guiding developers toward scalable and maintainable solutions.}
+            \bulletPoint{Partner with the Engineering Manager to help oversee 15 engineers, leading PI planning, cross-team coordination, technical priorities, and broader delivery planning.}
+            \bulletPoint{Led modernization of DPX engineering practices across releases, automated testing, feature flags, observability tooling, coding standards, UX workflows, and AI-assisted tooling.}
+        \bulletPointListEnd
+    \experienceSectionCombined
+        {Senior Software Engineer\normalfont, \textit{Ncontracts (acquired Venminder)} -- Remote}{December 22 -- July 2025}
+        {Senior Software Engineer I\normalfont, \textit{Venminder} -- Remote}{}
+        {Software Engineer II\normalfont, \textit{Venminder} -- Remote}{}
+        \small{Control Assessments is an internal third-party risk management application that helps SMEs evaluate vendor controls and generate client-facing risk assessment reports.}
+        \bulletPointListStart
+            \bulletPoint{Directed front-end development of the Control Assessments internal application, which generates vendor assessments and contributes to over 60\% (\~\$20M) of the company’s total revenue.}
+            \bulletPoint{Collaborated with the creation of a reusable component library of 25+ components used by 40+ developers and 3 codebases, standardizing design language and improving accessibility.}
+            \bulletPoint{Led company-wide initiative to implement a front-end state management system using in-memory variables, browser storage, and URL parameters, removing 800+ lines of code and 20+ duplicate API requests.}
+            \bulletPoint{Spearheaded the design and implementation of the Playwright testing framework, integrating it with Azure DevOps to automate release testing reports in the internal tool, accelerating release cycles by 18\%.}
+            % \bulletPoint{Leading a full front-end rewrite of the Control Assessments application from Aurelia to React, modernizing 70,000+ lines of code as part of the broader initiative to unify the Venminder and Ncontracts product suites.}
+        \bulletPointListEnd
+    \experienceSection
+        {Cloud Application UI Developer\normalfont, \textit{Hexagon} -- Madison, AL}{January 2021 -- December 2022}
+        \small{HxGN Connect is a cloud-based public safety platform that helps organizations share, monitor, and act on operational data across connected systems.}
+        \bulletPointListStart
+            \bulletPoint{Developed front-end features within an Angular-based micro-frontend architecture spanning 42 NPM packages, collaborating with 25+ engineers across the HxGN Connect platform.}
+            \bulletPoint{Led an initiative to share TypeScript business logic across web and mobile platforms using NPM, improving code consistency, reducing duplication, and streamlining cross-platform development.}
+            \bulletPoint{Implemented real-time notifications in Angular using SignalR, including throttling logic and UI integration via toast messages to ensure a responsive and non-intrusive user experience.}
+        \bulletPointListEnd
+    \experienceSectionListEnd
+
+% Education
+\vspace{-5pt}
+\section{Education}
+\vspace{-4pt}
+\begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{B.S. in Computer Science\normalfont, with a Minor in Mathematics} & \small\color{gray}August 2017 -- December 2020 \\
+    \small\color{gray}The University of Alabama & \small Tuscaloosa, AL \\
+\end{tabular*}
+
+\end{document}

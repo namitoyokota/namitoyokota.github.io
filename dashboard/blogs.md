@@ -11,6 +11,41 @@ Blogs to write next on https://hashnode.com/@namito
   - Not all devs are full stack, team bonding time, build relationships, I’m the protector and the shield.
   - Agile, grooming, team building, meetings, aync, roles
 - [ ] Jesus like mentorship
+- [ ] Writing user guides as the feature owner
+- [ ] Leading a cross-team migration you can't fully control
+- [ ] How to measure adoption metrics
+- [ ] Becoming the documentation person with AI
+- [ ] How to sell ideas
+  - mockups
+  - pros and cons
+  - examples
+  - before and after
+  - money
+  - business aspect
+  - just do it during holidays/overtime
+- [ ] Your app needs a game
+  - dino game
+  - team morale
+  - feature flag
+  - easter egg
+- [ ] Your first 90 days on a new team
+  - read documentation
+  - ask questions
+  - pull prs
+  - pair program
+  - mob session
+  - testing
+  - improve onboarding docs
+  - fix bugs
+  - implement a small feature
+  - ask ai
+- [ ] Delegating when you're the fastest implementer on the team
+- [ ] Saying no to stakeholders without burning trust
+- [ ] Using prototypes to align product, design, and engineering early
+- [ ] You're not the smartest person in the room
+  - give context
+  - define words
+  - "Running architecture conversations as a lead, not the smartest person in the room"
 
 ### technical
 

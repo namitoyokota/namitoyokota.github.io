@@ -72,6 +72,11 @@ venminder
 - [ ] Implementing Husky for Pre-Commit Hooks
 - [ ] Creating a component library from scratch
 
+### projects
+
+- [ ] ngx-rough-notation
+- [ ] vs-cloc
+
 ## already written
 
 venminder

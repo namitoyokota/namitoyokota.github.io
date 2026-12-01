@@ -6,6 +6,14 @@ Blogs to write next on https://hashnode.com/@namito
 
 ### career
 
+- [ ] Inside a full-time developer's notebook
+  - stand up
+  - 1 on 1
+  - tech debt
+  - ideas
+  - documents
+  - deadlines
+  - goals
 - [ ] If I was an engineering manager
   - Man-month book
   - Not all devs are full stack, team bonding time, build relationships, I’m the protector and the shield.

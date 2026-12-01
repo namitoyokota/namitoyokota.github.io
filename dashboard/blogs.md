@@ -14,6 +14,8 @@ Blogs to write next on https://hashnode.com/@namito
   - documents
   - deadlines
   - goals
+- [ ] Write "For Dummies" series
+  - when you join a new team, start writing a series of documentation
 - [ ] If I was an engineering manager
   - Man-month book
   - Not all devs are full stack, team bonding time, build relationships, I’m the protector and the shield.

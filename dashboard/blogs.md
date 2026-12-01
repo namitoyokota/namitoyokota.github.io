@@ -77,6 +77,10 @@ venminder
 - [ ] ngx-rough-notation
 - [ ] vs-cloc
 
+### book summaries/analysis
+
+- [ ] mythical man month
+
 ## already written
 
 venminder

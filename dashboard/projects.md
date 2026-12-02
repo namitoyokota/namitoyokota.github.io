@@ -4,10 +4,16 @@ Ideas for my next project
 
 npm package
 
+- [ ] Rough Charts to React 19
 - [ ] Goodreads React component
   - Takes in csv from Goodreads
   - Renders in a clean UI
   - Publish on npm
+
+parsing/rendering tool
+
+- [ ] roughcharts.js
+  - like mermaid.js embedded inside Markdown
 
 chrome extension
 

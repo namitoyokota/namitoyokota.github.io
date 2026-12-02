@@ -14,7 +14,7 @@ Blogs to write next on https://hashnode.com/@namito
   - documents
   - deadlines
   - goals
-- [ ] Write "For Dummies" series
+- [ ] Write "For Dummies"/"5th Grader" series
   - when you join a new team, start writing a series of documentation
 - [ ] If I was an engineering manager
   - Man-month book

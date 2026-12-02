@@ -61,6 +61,15 @@ Blogs to write next on https://hashnode.com/@namito
 
 geico
 
+- [ ] !!! The new bottleneck of AI coding
+  - code reviews
+  - testing
+  - bug fixes
+  - rollback
+  - firefighting
+  - edge cases
+- [ ] My advice for entry-level engineers in the world of AI
+- [ ] Setting up your codebase as an AI factory
 - [ ] Everything I learned from working on a data engineering application
   - ingestion, conformed, presentation, analytics
   - airflow, airbyte, flink, spark
@@ -87,7 +96,7 @@ venminder
 - [ ] ngx-rough-notation
 - [ ] vs-cloc
 
-### book summaries/analysis
+### book summaries/case study
 
 - [ ] mythical man month
 

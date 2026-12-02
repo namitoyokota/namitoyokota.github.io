@@ -5,6 +5,9 @@ Ideas for my next project
 npm package
 
 - [ ] Rough Charts to React 19
+  - https://github.com/beizhedenglong/rough-charts
+  - https://beizhedenglong.github.io/rough-charts/?path=/docs/roughcharts--page
+  - 
 - [ ] Goodreads React component
   - Takes in csv from Goodreads
   - Renders in a clean UI
@@ -12,8 +15,12 @@ npm package
 
 parsing/rendering tool
 
-- [ ] roughcharts.js
+- [ ] Rough Markdown
+  - Rought.js library inside Markdown 
   - like mermaid.js embedded inside Markdown
+  - https://github.com/beizhedenglong/rough-charts
+  - https://roughjs.com/
+  - https://roughnotation.com/
 
 chrome extension
 

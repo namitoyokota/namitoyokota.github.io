@@ -82,6 +82,7 @@ geico
 - [ ] Brainstorming with AI through HTML mockups & markdown
   - driver.js for presentation
 - [ ] Your app should have a "Help with AI" button
+- [ ] Cybersecurity for Front End Developers
 
 venminder
 
